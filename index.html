@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Management System — by Chaudhary Muhammad Ahmad</title>
+<meta name="description" content="A clean, working school management system: students, teachers, classes, attendance, fees and results in one dashboard.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">S</span><div><strong>School Manager</strong><small>Admin dashboard</small></div></div>
+    <nav id="nav" aria-label="Main">
+      <button data-view="dashboard" class="active">Dashboard</button>
+      <button data-view="students">Students</button>
+      <button data-view="teachers">Teachers</button>
+      <button data-view="classes">Classes</button>
+      <button data-view="attendance">Attendance</button>
+      <button data-view="fees">Fees</button>
+      <button data-view="results">Results</button>
+    </nav>
+    <div class="side-note">
+      <p>Demo data is saved in your browser (localStorage). Nothing is sent to a server.</p>
+      <button id="resetData" class="ghost">Reset demo data</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><h1 id="viewTitle">Dashboard</h1><p id="viewSubtitle">School overview at a glance</p></div>
+      <span class="badge">Academic Year 2026–27</span>
+    </header>
+    <section id="content" aria-live="polite"></section>
+    <footer class="footer">Built by <a href="https://cmaworld.vercel.app" target="_blank" rel="noopener">Chaudhary Muhammad Ahmad</a> · <a href="https://github.com/CEOPROFILEOFFICIAL/School-Management-System" target="_blank" rel="noopener">GitHub repository</a></footer>
+  </main>
+</div>
+
+<dialog id="modal">
+  <form method="dialog" id="modalForm">
+    <h2 id="modalTitle">Add</h2>
+    <div id="modalFields"></div>
+    <p id="modalError" class="error" role="alert"></p>
+    <div class="modal-actions">
+      <button value="cancel" formnovalidate class="ghost">Cancel</button>
+      <button id="modalSave" value="save" class="primary">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
